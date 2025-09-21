@@ -1,0 +1,130 @@
+@media screen and (min-width: 992px) {
+.container{
+  width: 83%;
+}
+.section{
+  margin-bottom: 5rem;
+}
+.flex-desktop{
+  flex-direction: row;
+  justify-content: space-between;
+}
+.flex-row-reverse{
+  flex-direction: row-reverse;
+}
+.img-center{
+  text-align: center;
+}
+.icon-service{
+  grid-template-columns: repeat(3,1fr);
+}
+.products-con{
+  grid-template-columns: repeat(3,1fr);
+}
+.width-75{
+  width: 75%;
+}
+.width-50{
+  width: 50%;
+}
+.icon-service{
+  grid-template-columns: repeat(2,1fr);
+}
+.testimonials{
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  margin-top: 4rem;
+}
+.testimonials > *{
+  flex: 1;
+}
+.tes{
+  text-align: left;
+}
+.flex-star{
+  align-items: flex-start;
+}
+.team-con{
+  grid-template-columns: repeat(4,1fr);
+}
+.part .title-left{
+  text-align: center;
+}
+.part .title-left .paragraph{
+  margin: auto;
+}
+.partners{
+  grid-template-columns: repeat(4,1fr);
+  margin:3rem 0 ;
+}
+.partner img{
+  width: 100%;
+}
+.bl .title-left{
+  text-align: center;
+}
+.bl .title-left .paragraph{
+  margin: auto;
+}
+.blog-container{
+  grid-template-columns: repeat(3,1fr);
+}
+.contac{
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin-top: 8rem;
+}
+.contac > *{
+  flex: 1;
+}
+.input-con{
+  grid-template-columns: repeat(2,1fr);
+}
+.top-footer{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-top: 8rem;
+}
+.top-footer > *{
+  flex: 1;
+}
+.links{
+  justify-content: space-evenly;
+  margin-right: 8rem;
+}
+.bottom-footer{
+  flex-direction: row;
+  align-items: center;
+}
+.bottom-footer .copyright-socials{
+  margin-left: 2rem;
+}
+.mobile-hidden{
+  display: block;
+}
+.desktop-hidden{
+  display: none;
+}
+.desktop-menu  ul{
+  display: flex;
+  margin-bottom: 2rem;
+}
+.desktop-menu  ul li{
+  margin: 0.2rem 1rem;
+}
+.desktop-menu  ul li a{
+  font-size: 1.1rem;
+  color: var(--title-color);
+  transition: all 0.2s ease-in-out;
+}
+.desktop-menu  ul li:hover a{
+  color: var(--primary-color);
+}
+
+
+
+}
